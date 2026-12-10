@@ -18,6 +18,12 @@ claude mcp add --transport http vercel https://mcp.vercel.com
 
 # Netlify - Static site deployment
 claude mcp add --transport http netlify https://netlify-mcp.netlify.app/mcp
+
+# Floo - Build and run production web apps with your agent: hosting, Postgres,
+# auth, scheduled jobs and storage (set FLOO_KEY to your Floo API key, or
+# authenticate with OAuth via /mcp and drop the --header flag)
+claude mcp add --transport http floo https://api.getfloo.com/mcp \
+  --header "Authorization: Bearer ${FLOO_KEY}"
 ```
 
 ### Documentation & Knowledge

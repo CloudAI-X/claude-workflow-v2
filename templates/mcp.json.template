@@ -26,6 +26,14 @@
       "type": "http",
       "url": "https://mcp.notion.com/mcp"
     },
+    "floo": {
+      "$comment": "Floo - build and run production web apps with your agent: hosting, Postgres, auth, scheduled jobs and storage (OAuth via /mcp, or set FLOO_KEY to your Floo API key)",
+      "type": "http",
+      "url": "https://api.getfloo.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${FLOO_KEY}"
+      }
+    },
     "filesystem": {
       "$comment": "Extended filesystem access beyond working directory",
       "command": "npx",
